@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Services — EASTCSO</title>
+<meta name="description" content="EASTCSO student services: mentorship, welfare, counselling, careers and more.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-grid">
+    <a href="index.html" class="brand">
+      <img class="header-logo" src="images/logo-eastcso.jpg" alt="EASTCSO logo" style="background:#0B2545">
+      <span class="brand-text">
+        <span class="org">EASTCSO</span><br>
+        <span class="sub">EASTC Students Organization</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="leadership.html">Leadership</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="announcements.html">Announcements</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="activities.html">Activities</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <img class="header-logo" src="images/logo-eastc.jpg" alt="EASTC logo">
+      <a href="contact.html" class="btn btn-gold btn-sm">Join Us</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <div class="crumb"><a href="index.html">Home</a> / Student Services</div>
+    <h1>Student Services</h1>
+    <p class="lead">Practical support for every EASTC student — academic, financial and personal.</p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="layout">
+    <div class="content-col">
+
+      <section aria-labelledby="svc-h">
+        <span class="eyebrow">What we offer</span>
+        <h2 id="svc-h">Our services</h2>
+        <hr class="section-rule">
+        <div class="card-grid">
+          <article class="card"><div class="card-body"><span class="tag">Academic</span><h3>Mentorship</h3><p class="muted" style="font-size:.9rem">Senior students pair with first years for study support each semester.</p></div></article>
+          <article class="card"><div class="card-body"><span class="tag">Wellbeing</span><h3>Welfare &amp; Counselling</h3><p class="muted" style="font-size:.9rem">Confidential peer support and referral to professional counsellors.</p></div></article>
+          <article class="card"><div class="card-body"><span class="tag">Health</span><h3>Sports &amp; Recreation</h3><p class="muted" style="font-size:.9rem">Access to the gym, sports field and inter-class leagues.</p></div></article>
+          <article class="card"><div class="card-body"><span class="tag">Careers</span><h3>Career Guidance</h3><p class="muted" style="font-size:.9rem">CV clinics, mock interviews and employer connections.</p></div></article>
+          <article class="card"><div class="card-body"><span class="tag">Housing</span><h3>Accommodation Help Desk</h3><p class="muted" style="font-size:.9rem">Guidance on hostel allocation and off-campus housing.</p></div></article>
+          <article class="card"><div class="card-body"><span class="tag">Finance</span><h3>Emergency Welfare Fund</h3><p class="muted" style="font-size:.9rem">Short-term support for students facing urgent hardship.</p></div></article>
+        </div>
+      </section>
+
+      <section aria-labelledby="table-h">
+        <span class="eyebrow">Who to contact</span>
+        <h2 id="table-h">Service desks</h2>
+        <hr class="section-rule">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Service</th><th>Office</th><th>Hours</th><th>Contact</th></tr></thead>
+            <tbody>
+              <tr><td>Mentorship</td><td>Students' Centre, Rm 3</td><td>Mon–Fri, 09:00–15:00</td><td>mentorship@eastc.ac.tz</td></tr>
+              <tr><td>Welfare &amp; Counselling</td><td>Students' Centre, Rm 5</td><td>Mon–Fri, 08:30–16:00</td><td>welfare@eastc.ac.tz</td></tr>
+              <tr><td>Career Guidance</td><td>Careers Office, Admin Block</td><td>Tue &amp; Thu, 10:00–14:00</td><td>careers@eastc.ac.tz</td></tr>
+              <tr><td>Accommodation</td><td>Hostel Office</td><td>Mon–Fri, 08:00–16:30</td><td>hostels@eastc.ac.tz</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="request-h">
+        <span class="eyebrow">Need help?</span>
+        <h2 id="request-h">Request a service</h2>
+        <hr class="section-rule">
+        <div class="form-card">
+          <form onsubmit="event.preventDefault(); this.querySelector('.form-msg').classList.add('show','ok'); this.querySelector('.form-msg').textContent='Request received — the relevant desk will contact you within 2 working days.'; this.reset();">
+            <div class="form-msg ok" style="margin-bottom:1em"></div>
+            <div class="form-grid">
+              <div><label for="sv-name">Full name</label><input type="text" id="sv-name" required placeholder="Your name"></div>
+              <div><label for="sv-reg">Registration number</label><input type="text" id="sv-reg" required placeholder="e.g. EASTC/DS/2024/0123"></div>
+              <div class="full"><label for="sv-service">Service needed</label>
+                <select id="sv-service">
+                  <option>Mentorship</option>
+                  <option>Welfare &amp; Counselling</option>
+                  <option>Career Guidance</option>
+                  <option>Accommodation Help Desk</option>
+                  <option>Emergency Welfare Fund</option>
+                </select>
+              </div>
+              <div class="full"><label for="sv-notes">Brief description</label><textarea id="sv-notes" placeholder="Tell us briefly what you need"></textarea></div>
+            </div>
+            <div class="form-actions"><button type="submit" class="btn btn-gold">Submit request</button></div>
+          </form>
+        </div>
+      </section>
+
+    </div>
+
+    <aside class="sidebar" aria-label="Sidebar">
+      <div class="widget">
+        <h3>Quick links</h3>
+        <ul>
+          <li><a href="activities.html">Clubs &amp; Activities →</a></li>
+          <li><a href="leadership.html">Meet the Leadership →</a></li>
+          <li><a href="contact.html">Contact the Office →</a></li>
+        </ul>
+      </div>
+      <div class="widget widget-navy">
+        <h3>In crisis?</h3>
+        <p>For urgent welfare matters, go directly to the Students' Centre, Rm 5, or call the office line.</p>
+        <a href="contact.html" class="btn btn-gold btn-sm">Emergency contact</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-about">
+      <h4>EASTCSO</h4>
+      <p>The official students' organization of the Eastern Africa Statistical Training Centre (EASTC).</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="leadership.html">Leadership</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="announcements.html">Announcements</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Student Life</h4>
+      <ul>
+        <li><a href="services.html">Student Services</a></li>
+        <li><a href="activities.html">Clubs &amp; Activities</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li>P.O. Box 35103, Dar es Salaam</li>
+        <li>+255 22 292 5000</li>
+        <li>eastcso@eastc.ac.tz</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© <span data-year></span> EASTC Students Organization — All rights reserved. · <span data-db-status class="db-status"></span></div>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

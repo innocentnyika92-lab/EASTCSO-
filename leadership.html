@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leadership — EASTCSO</title>
+<meta name="description" content="Meet the EASTC Students Organization executive committee and leadership structure.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-grid">
+    <a href="index.html" class="brand">
+      <img class="header-logo" src="images/logo-eastcso.jpg" alt="EASTCSO logo" style="background:#0B2545">
+      <span class="brand-text">
+        <span class="org">EASTCSO</span><br>
+        <span class="sub">EASTC Students Organization</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="leadership.html">Leadership</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="announcements.html">Announcements</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="activities.html">Activities</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <img class="header-logo" src="images/logo-eastc.jpg" alt="EASTC logo">
+      <a href="contact.html" class="btn btn-gold btn-sm">Join Us</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <div class="crumb"><a href="index.html">Home</a> / Leadership</div>
+    <h1>Leadership</h1>
+    <p class="lead">The 2026/2027 EASTCSO Executive Committee, elected by the student body during the July general assembly.</p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="layout">
+    <div class="content-col">
+
+      <section aria-labelledby="exec-h">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Executive committee</span>
+            <h2 id="exec-h" style="margin-bottom:0">Meet your leaders <span class="muted" style="font-size:1rem;font-weight:400">(<span data-leaders-count>0</span>)</span></h2>
+          </div>
+          <button class="btn btn-outline btn-sm" id="leaders-reset-demo" style="color:var(--navy);border-color:var(--line)">Reset demo data</button>
+        </div>
+        <hr class="section-rule">
+        <div class="card-grid" id="leaders-grid"></div>
+        <div id="leaders-empty" class="empty-state" style="display:none;margin-top:1em">
+          <p style="margin-bottom:.3em"><strong>No leaders yet.</strong></p>
+          <p class="muted" style="margin:0">Use the form below to add the first committee member.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="leader-form-title">
+        <span class="eyebrow">Create &amp; update</span>
+        <h2 id="leader-form-title" style="margin-bottom:.2em">Add a new leader</h2>
+        <hr class="section-rule">
+        <div class="form-card">
+          <form id="leader-form">
+            <div id="leader-form-msg" class="form-msg"></div>
+            <div class="form-grid">
+              <div>
+                <label for="ldr-name">Full name</label>
+                <input type="text" id="ldr-name" name="name" placeholder="e.g. Amina R. Mwakalinga" required>
+              </div>
+              <div>
+                <label for="ldr-position">Position</label>
+                <input type="text" id="ldr-position" name="position" placeholder="e.g. Chairperson" required>
+              </div>
+              <div class="full">
+                <label for="ldr-photo">Photo path or URL</label>
+                <input type="text" id="ldr-photo" name="photo" placeholder="e.g. images/portraits/portrait-male-1.jpg">
+              </div>
+              <div class="full">
+                <label for="ldr-bio">Short bio</label>
+                <textarea id="ldr-bio" name="bio" placeholder="Course, year and role responsibilities"></textarea>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-gold">Save leader</button>
+              <button type="button" class="btn btn-outline" style="color:var(--navy);border-color:var(--line)" id="leader-cancel-edit" hidden>Cancel edit</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section aria-labelledby="structure-h">
+        <span class="eyebrow">How we're organized</span>
+        <h2 id="structure-h">Leadership structure</h2>
+        <hr class="section-rule">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Level</th><th>Body</th><th>Reports to</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>General Assembly (all students)</td><td>—</td></tr>
+              <tr><td>2</td><td>Executive Committee</td><td>General Assembly</td></tr>
+              <tr><td>3</td><td>Class Representatives</td><td>Executive Committee</td></tr>
+              <tr><td>4</td><td>Club &amp; Society Leaders</td><td>Executive Committee</td></tr>
+              <tr><td>5</td><td>EASTC Directorate of Students' Affairs</td><td>Liaises with Executive Committee</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </div>
+
+    <aside class="sidebar" aria-label="Sidebar">
+      <div class="widget">
+        <h3>How it works</h3>
+        <ul style="gap:.5em">
+          <li style="font-size:.85rem" class="muted"><strong>Add:</strong> fill the form below and select Save leader.</li>
+          <li style="font-size:.85rem" class="muted"><strong>Edit:</strong> select Edit on any leader's card.</li>
+          <li style="font-size:.85rem" class="muted"><strong>Delete:</strong> select Delete, then confirm.</li>
+        </ul>
+      </div>
+      <div class="widget">
+        <h3>Elections</h3>
+        <p class="muted" style="font-size:.88rem">Executive elections are held every July. Nominations open two weeks before the general assembly.</p>
+      </div>
+      <div class="widget">
+        <h3>Upcoming events</h3>
+        <ul data-widget-upcoming><li class="muted" style="font-size:.85rem">Loading…</li></ul>
+      </div>
+      <div class="widget widget-navy">
+        <h3>Want to lead?</h3>
+        <p>Class representative positions open every semester. Speak to your current class rep to learn more.</p>
+        <a href="contact.html" class="btn btn-gold btn-sm">Ask the office</a>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-about">
+      <h4>EASTCSO</h4>
+      <p>The official students' organization of the Eastern Africa Statistical Training Centre (EASTC).</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="leadership.html">Leadership</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="announcements.html">Announcements</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Student Life</h4>
+      <ul>
+        <li><a href="services.html">Student Services</a></li>
+        <li><a href="activities.html">Clubs &amp; Activities</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li>P.O. Box 35103, Dar es Salaam</li>
+        <li>+255 22 292 5000</li>
+        <li>eastcso@eastc.ac.tz</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© <span data-year></span> EASTC Students Organization — All rights reserved. · <span data-db-status class="db-status"></span></div>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/main.js"></script>
+<script src="js/leadership.js"></script>
+</body>
+</html>
